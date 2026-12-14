@@ -147,6 +147,18 @@ And this is only the beginning. In time, we will work on many more things — ne
 
 None of this work is free to run. Relief goods, scholarships, saplings, winter clothing, medical help, the blood donor platform, the Journal and the people who coordinate them all depend on the generosity of those who believe in the work. **Donations are what keep this non-profit work going**, and every contribution, large or small, is received with gratitude and accounted for openly.
 
+### Donate directly
+
+You can donate right now, without leaving this page. **Send Money** to the following number via **bKash, Nagad, Rocket or Upay**:
+
+```
++8801338708601
+```
+
+Please write a reference such as **"RDB Donation"** when you send. After sending, please verify or share your transaction ID through [www.rdbfoundation.com/donate](https://www.rdbfoundation.com/donate) or through the contact details below, so that your donation can be recorded and a receipt issued for it.
+
+### Donate through the website
+
 **[Donate to RDB Foundation](https://www.rdbfoundation.com/donate)**
 
 On the donation page you can choose where your gift goes — the general fund for any humanitarian work, the goat campaign that helps a family become self-reliant, the zakat fund, or the tree campaign — and give through the payment methods listed there, including **bKash, Nagad, Rocket and bank**. After verification, your receipt can be checked and downloaded using your transaction ID.
