@@ -15,7 +15,7 @@ livelihood, environment, honest commerce and independent journalism.
 [![Blood](https://img.shields.io/badge/Blood-blood.rdb.bd-b42318?style=flat-square)](https://blood.rdb.bd/)
 [![eZone](https://img.shields.io/badge/RDB_eZone-ezone.rdb.bd-0e7c61?style=flat-square)](https://ezone.rdb.bd/)
 [![Journal](https://img.shields.io/badge/RDB_Journal-journal.rdb.bd-57606a?style=flat-square)](https://journal.rdb.bd/)
-[![Donate](https://img.shields.io/badge/Support-Donate-bf8700?style=flat-square)](https://github.com/rdb-bd/donate)
+[![Donate](https://img.shields.io/badge/Support-Donate-bf8700?style=flat-square)](https://rdb-bd.github.io/donate/)
 
 </div>
 
@@ -35,7 +35,7 @@ What started as one foundation has grown into a small family of connected initia
 | **Blood RDB** | Bangladesh's largest free blood donor foundation and network, with **21,920 registered donors** (live counter checked 14 December 2026), connecting verified donors with patients and their families across Bangladesh | [blood.rdb.bd](https://blood.rdb.bd/) |
 | **RDB eZone** | A quality-products shop under the Foundation, where 25% of business profit is spent for poor and disadvantaged people | [ezone.rdb.bd](https://ezone.rdb.bd/) |
 | **RDB Journal** | A Bengali online newspaper committed to objective, impartial journalism, with local news down to district and upazila level | [journal.rdb.bd](https://journal.rdb.bd/) |
-| **Donate** | Support the non-profit work directly from GitHub | [github.com/rdb-bd/donate](https://github.com/rdb-bd/donate) |
+| **Donate** | Support the non-profit work directly | [rdb-bd.github.io/donate](https://rdb-bd.github.io/donate/) |
 
 ---
 
@@ -150,7 +150,7 @@ None of this work is free to run. Relief goods, scholarships, saplings, winter c
 
 ### Donate directly
 
-You can donate right now, without leaving GitHub. **Send Money** to the following number via **bKash, Nagad, Rocket or Upay**:
+You can donate right now. **Send Money** to the following number via **bKash, Nagad, Rocket or Upay**:
 
 ```
 +8801338708601
@@ -158,11 +158,11 @@ You can donate right now, without leaving GitHub. **Send Money** to the followin
 
 Please write a reference such as **"RDB Donation"** when you send. After sending, please verify or share your transaction ID through the contact details below, so that your donation can be recorded and a receipt issued for it.
 
-### Our donation page on GitHub
+### Our donation page
 
-**[Donate to RDB.BD — github.com/rdb-bd/donate](https://github.com/rdb-bd/donate)**
+**[Donate to RDB.BD — rdb-bd.github.io/donate](https://rdb-bd.github.io/donate/)**
 
-Our full donation page lives here on GitHub. It explains why donations are needed, what they support — the blood network, education, relief, livelihood, tree planting and winter clothing — and how to verify your transaction ID and receive a receipt.
+Our full donation page explains why donations are needed, what they support — the blood network, education, relief, livelihood, tree planting and winter clothing — and how to verify your transaction ID and receive a receipt.
 
 There are other ways to stand with us, too:
 
@@ -177,7 +177,7 @@ Please note: blood donation through Blood RDB is always completely free. Never p
 
 - Website: [www.rdb.bd](https://www.rdb.bd)
 - Foundation: [www.rdbfoundation.com](https://www.rdbfoundation.com/)
-- Donate: [github.com/rdb-bd/donate](https://github.com/rdb-bd/donate)
+- Donate: [rdb-bd.github.io/donate](https://rdb-bd.github.io/donate/)
 - Email: info@rdbfoundation.com
 - Helpline / WhatsApp: 01823-137030
 
