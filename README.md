@@ -1,6 +1,6 @@
 <div align="center">
 
-# RDB Group Bangladesh
+# RDB.BD
 
 ### রুখে দাঁড়াও বাংলাদেশ
 
@@ -10,12 +10,12 @@ A non-political, non-profit humanitarian family of initiatives, established in 2
 working across Bangladesh in blood donation, education, disaster relief,
 livelihood, environment, honest commerce and independent journalism.
 
-[![RDB Group](https://img.shields.io/badge/RDB_Group-Est._2020-1a7f37?style=flat-square)](https://www.rdb.bd)
+[![RDB.BD](https://img.shields.io/badge/RDB.BD-Est._2020-1a7f37?style=flat-square)](https://www.rdb.bd)
 [![Foundation](https://img.shields.io/badge/RDB_Foundation-rdbfoundation.com-0969da?style=flat-square)](https://www.rdbfoundation.com/)
 [![Blood](https://img.shields.io/badge/Blood-blood.rdb.bd-b42318?style=flat-square)](https://blood.rdb.bd/)
 [![eZone](https://img.shields.io/badge/RDB_eZone-ezone.rdb.bd-0e7c61?style=flat-square)](https://ezone.rdb.bd/)
 [![Journal](https://img.shields.io/badge/RDB_Journal-journal.rdb.bd-57606a?style=flat-square)](https://journal.rdb.bd/)
-[![Donate](https://img.shields.io/badge/Support-Donate-bf8700?style=flat-square)](https://www.rdbfoundation.com/donate)
+[![Donate](https://img.shields.io/badge/Support-Donate-bf8700?style=flat-square)](https://github.com/rdb-bd/donate)
 
 </div>
 
@@ -23,7 +23,7 @@ livelihood, environment, honest commerce and independent journalism.
 
 ## Who we are
 
-**RDB Group Bangladesh** began in **2020** with a simple conviction: ordinary people, organised with honesty and discipline, can stand beside their neighbours in the moments that matter most. Our work is non-political and non-profit. We are guided by a written constitution, led by people chosen for their work rather than their background, and committed to keeping our accounts open to those who trust us with their support.
+**RDB.BD** began in **2020** with a simple conviction: ordinary people, organised with honesty and discipline, can stand beside their neighbours in the moments that matter most. Our work is non-political and non-profit. We are guided by a written constitution, led by people chosen for their work rather than their background, and committed to keeping our accounts open to those who trust us with their support.
 
 What started as one foundation has grown into a small family of connected initiatives — each with its own purpose, all serving the same people.
 
@@ -35,6 +35,7 @@ What started as one foundation has grown into a small family of connected initia
 | **Blood RDB** | Bangladesh's largest free blood donor foundation and network, with **21,920 registered donors** (live counter checked 14 December 2026), connecting verified donors with patients and their families across Bangladesh | [blood.rdb.bd](https://blood.rdb.bd/) |
 | **RDB eZone** | A quality-products shop under the Foundation, where 25% of business profit is spent for poor and disadvantaged people | [ezone.rdb.bd](https://ezone.rdb.bd/) |
 | **RDB Journal** | A Bengali online newspaper committed to objective, impartial journalism, with local news down to district and upazila level | [journal.rdb.bd](https://journal.rdb.bd/) |
+| **Donate** | Support the non-profit work directly from GitHub | [github.com/rdb-bd/donate](https://github.com/rdb-bd/donate) |
 
 ---
 
@@ -149,19 +150,19 @@ None of this work is free to run. Relief goods, scholarships, saplings, winter c
 
 ### Donate directly
 
-You can donate right now, without leaving this page. **Send Money** to the following number via **bKash, Nagad, Rocket or Upay**:
+You can donate right now, without leaving GitHub. **Send Money** to the following number via **bKash, Nagad, Rocket or Upay**:
 
 ```
 +8801338708601
 ```
 
-Please write a reference such as **"RDB Donation"** when you send. After sending, please verify or share your transaction ID through [www.rdbfoundation.com/donate](https://www.rdbfoundation.com/donate) or through the contact details below, so that your donation can be recorded and a receipt issued for it.
+Please write a reference such as **"RDB Donation"** when you send. After sending, please verify or share your transaction ID through the contact details below, so that your donation can be recorded and a receipt issued for it.
 
-### Donate through the website
+### Our donation page on GitHub
 
-**[Donate to RDB Foundation](https://www.rdbfoundation.com/donate)**
+**[Donate to RDB.BD — github.com/rdb-bd/donate](https://github.com/rdb-bd/donate)**
 
-On the donation page you can choose where your gift goes — the general fund for any humanitarian work, the goat campaign that helps a family become self-reliant, the zakat fund, or the tree campaign — and give through the payment methods listed there, including **bKash, Nagad, Rocket and bank**. After verification, your receipt can be checked and downloaded using your transaction ID.
+Our full donation page lives here on GitHub. It explains why donations are needed, what they support — the blood network, education, relief, livelihood, tree planting and winter clothing — and how to verify your transaction ID and receive a receipt.
 
 There are other ways to stand with us, too:
 
@@ -176,6 +177,7 @@ Please note: blood donation through Blood RDB is always completely free. Never p
 
 - Website: [www.rdb.bd](https://www.rdb.bd)
 - Foundation: [www.rdbfoundation.com](https://www.rdbfoundation.com/)
+- Donate: [github.com/rdb-bd/donate](https://github.com/rdb-bd/donate)
 - Email: info@rdbfoundation.com
 - Helpline / WhatsApp: 01823-137030
 
@@ -183,7 +185,7 @@ Please note: blood donation through Blood RDB is always completely free. Never p
 
 <div align="center">
 
-**RDB Group Bangladesh — established 2020**
+**RDB.BD — established 2020**
 
 Non-political. Non-profit. Humanitarian.
 
