@@ -10,12 +10,13 @@ A non-political, non-profit humanitarian family of initiatives, established in 2
 working across Bangladesh in blood donation, education, disaster relief,
 livelihood, environment, honest commerce and independent journalism.
 
+[![Donation](https://img.shields.io/badge/Donation-Support_RDB.BD-bf8700?style=for-the-badge)](https://rdb-bd.github.io/donate/)
+
 [![RDB.BD](https://img.shields.io/badge/RDB.BD-Est._2020-1a7f37?style=flat-square)](https://www.rdb.bd)
 [![Foundation](https://img.shields.io/badge/RDB_Foundation-rdbfoundation.com-0969da?style=flat-square)](https://www.rdbfoundation.com/)
 [![Blood](https://img.shields.io/badge/Blood-blood.rdb.bd-b42318?style=flat-square)](https://blood.rdb.bd/)
 [![eZone](https://img.shields.io/badge/RDB_eZone-ezone.rdb.bd-0e7c61?style=flat-square)](https://ezone.rdb.bd/)
 [![Journal](https://img.shields.io/badge/RDB_Journal-journal.rdb.bd-57606a?style=flat-square)](https://journal.rdb.bd/)
-[![Donate](https://img.shields.io/badge/Support-Donate-bf8700?style=flat-square)](https://rdb-bd.github.io/donate/)
 
 </div>
 
@@ -36,6 +37,18 @@ What started as one foundation has grown into a small family of connected initia
 | **RDB eZone** | A quality-products shop under the Foundation, where 25% of business profit is spent for poor and disadvantaged people | [ezone.rdb.bd](https://ezone.rdb.bd/) |
 | **RDB Journal** | A Bengali online newspaper committed to objective, impartial journalism, with local news down to district and upazila level | [journal.rdb.bd](https://journal.rdb.bd/) |
 | **Donate** | Support the non-profit work directly | [rdb-bd.github.io/donate](https://rdb-bd.github.io/donate/) |
+
+---
+
+## Free tools
+
+Beautiful **free tools** are coming here, on this GitHub account, for everyone. Anyone may download and use them, and anyone may contribute updates through fork and Pull Request — maintainers review and merge good contributions, so the tools keep getting better for the people who rely on them.
+
+Our tools are free and open source under the **Apache License 2.0**, unless a repository states otherwise. In return, one thing is mandatory: **credit to RDB.BD must always be kept**, as Apache-2.0 legally requires keeping copyright and attribution notices and the NOTICE file. Modified versions must state that they were changed, and the RDB.BD name and logo may not be used to imply endorsement.
+
+Every tool we publish will carry our [donation page](https://rdb-bd.github.io/donate/) and an About RDB.BD section, so users can support the work, our non-profit activities move faster, and everyone learns what RDB.BD does.
+
+To contribute, please read our [contributing guide](https://github.com/rdb-bd/.github/blob/main/CONTRIBUTING.md) and [code of conduct](https://github.com/rdb-bd/.github/blob/main/CODE_OF_CONDUCT.md). Report security flaws privately to info@rdbfoundation.com, never in a public issue.
 
 ---
 
