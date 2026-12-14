@@ -32,7 +32,7 @@ What started as one foundation has grown into a small family of connected initia
 | Initiative | What it does | Visit |
 | --- | --- | --- |
 | **RDB Foundation** | Humanitarian field work: blood donation, medical assistance, education scholarships, disaster relief, livelihood support, tree planting and winter clothing | [rdbfoundation.com](https://www.rdbfoundation.com/) |
-| **Blood RDB** | A completely free voluntary blood donor network connecting verified donors with patients and their families across Bangladesh | [blood.rdb.bd](https://blood.rdb.bd/) |
+| **Blood RDB** | Bangladesh's largest free blood donor foundation and network, with **21,920 registered donors** (live counter checked 14 December 2026), connecting verified donors with patients and their families across Bangladesh | [blood.rdb.bd](https://blood.rdb.bd/) |
 | **RDB eZone** | A quality-products shop under the Foundation, where 25% of business profit is spent for poor and disadvantaged people | [ezone.rdb.bd](https://ezone.rdb.bd/) |
 | **RDB Journal** | A Bengali online newspaper committed to objective, impartial journalism, with local news down to district and upazila level | [journal.rdb.bd](https://journal.rdb.bd/) |
 
@@ -70,7 +70,11 @@ Trust is earned by openness, so the Foundation publishes how it works:
 
 **[blood.rdb.bd](https://blood.rdb.bd/)**
 
-When a patient needs blood, the family usually has hours, not days. Blood RDB exists for that moment: a **completely free**, non-profit, non-political platform that connects patients and their families directly with **verified voluntary blood donors** across all 64 districts of Bangladesh.
+> **Bangladesh's largest free blood donor foundation and network — 21,920 registered donors.**
+>
+> Live counters on [blood.rdb.bd](https://blood.rdb.bd/), checked 14 December 2026: **21,920 registered donors** across **61 active districts**. The numbers come from the live database and grow as new donors join.
+
+When a patient needs blood, the family usually has hours, not days. Blood RDB exists for that moment: a **completely free**, non-profit, non-political platform that connects patients and their families directly with **verified voluntary blood donors** across Bangladesh, with search covering all 64 districts.
 
 ### What the platform offers
 
